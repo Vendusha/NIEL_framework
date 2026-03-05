@@ -1,0 +1,8 @@
+package(USEPKG SimpleHists SimpleHistsUtils ScanUtils PyAnaUtils)
+
+######################################################################
+
+
+Package containing data files for the generators in the simulations.
+
+Primary author: Vendula.Maulerova@esss.se

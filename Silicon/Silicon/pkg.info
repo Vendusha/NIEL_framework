@@ -1,0 +1,9 @@
+package(USEPKG PyAna ScanUtils GriffAnaUtils SimpleHists)
+
+######################################################################
+
+Package containing launch scripts and Griff analysis code for the Silicon simulation project.
+
+Coulomb, nuc. elastic, inelastic scattering
+
+Primary author(s): Vendula Subert
